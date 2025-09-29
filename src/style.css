@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    /*外边距*/
+    padding: 0;
+    /*内边距*/
+    box-sizing: border-box;
+}
+/*星号代表通用选择器*/
+
+#map {
+    height: 100vh;
+}
+
+#change {
+    width: 50%;
+    height: 50%;
+    position:fixed; /*  固定位置  */
+    right: 0 ;/* 距离右边0*/
+    top:0;
+    z-index: 9;
+
+
+}
+
+
+/**/
